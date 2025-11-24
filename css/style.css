@@ -1,0 +1,18 @@
+* {padding: 0;
+margin: 0;
+box-sizing: border-box;}
+
+
+.title strong{ font-size: 40px;}
+.title {
+  border-bottom: 2px solid black;
+}
+
+.internal-box {border: 2px solid black;}
+.internal-box {margin: 10px 30px;}
+.internal-box {padding: 20px;}
+.internal-box strong{ font-size: 28px;}
+
+.sub-text { border-top: 2px solid black;}
+.sub-text {padding-left: 30px;
+padding-top: 10px;}
